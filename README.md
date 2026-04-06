@@ -39,3 +39,9 @@ Then open [http://localhost:5173](http://localhost:5173) in your browser.
 - **Vite** — Build tool and dev server
 - **Recharts** — Charts and data visualization
 - **Lucide React** — Icons
+
+## Application Preview
+
+Below is a preview of how the dashboard looks when the app is running locally:
+
+<img width="937" height="1305" alt="AdaptiveCash Dashboard preview" src="https://github.com/user-attachments/assets/ab03c095-151a-4903-be60-6e137f1238c2" />
