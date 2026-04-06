@@ -1,0 +1,1 @@
+export { ClientActivityTable } from "./ClientActivityTable";
